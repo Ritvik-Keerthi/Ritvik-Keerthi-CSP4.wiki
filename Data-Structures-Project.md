@@ -23,3 +23,8 @@ Key Features that are in Progress: Scoring system to reward players if answer is
 Key Features that are in Progress: Link to replit for harder levels if code is > 1 line (so that we don't run into errors with the .value call)
 
 
+
+![image](https://user-images.githubusercontent.com/89219486/158040920-5345f10d-bf95-482f-b319-c32c468c5956.png)
+
+![image](https://user-images.githubusercontent.com/89219486/158040923-c5733999-8dd3-4a59-ad57-8c06a9514bc5.png)
+
