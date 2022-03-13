@@ -12,3 +12,14 @@ Our project is dedicated to the learning, improvement, and utmost enjoyment of c
 
 
 Code Snippets for Key Learnings:
+
+How Questions are Created (hoping to shift to a const of questions in the future):
+![image](https://user-images.githubusercontent.com/89219486/158040786-9e95a90f-a878-4e34-9806-548a7339d423.png)
+
+Response to User Input:
+![image](https://user-images.githubusercontent.com/89219486/158040797-19121083-7785-41ee-ab58-bde0cc441e94.png)
+
+Key Features that are in Progress: Scoring system to reward players if answer is correct
+Key Features that are in Progress: Link to replit for harder levels if code is > 1 line (so that we don't run into errors with the .value call)
+
+
